@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="nexus-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/> <!-- Blue 500 -->
+      <stop offset="100%" stop-color="#8B5CF6"/> <!-- Violet 500 -->
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="100" height="100" rx="20" fill="#0F172A"/> <!-- Slate 900 background -->
+  
+  <!-- Outer Ring Elements -->
+  <circle cx="50" cy="50" r="35" fill="none" stroke="url(#nexus-gradient)" stroke-width="2" stroke-dasharray="10 6" opacity="0.4"/>
+  <circle cx="50" cy="50" r="25" fill="none" stroke="url(#nexus-gradient)" stroke-width="1.5" opacity="0.2"/>
+  
+  <!-- Network Nodes & Links -->
+  <path d="M50 25 L75 40 L75 70 L50 85 L25 70 L25 40 Z" fill="none" stroke="url(#nexus-gradient)" stroke-width="3" filter="url(#glow)"/>
+  
+  <!-- Central Nexus Core -->
+  <circle cx="50" cy="50" r="8" fill="url(#nexus-gradient)" filter="url(#glow)"/>
+  
+  <!-- Connection Lines to center -->
+  <line x1="50" y1="25" x2="50" y2="42" stroke="url(#nexus-gradient)" stroke-width="2" opacity="0.6"/>
+  <line x1="75" y1="40" x2="56" y2="46" stroke="url(#nexus-gradient)" stroke-width="2" opacity="0.6"/>
+  <line x1="75" y1="70" x2="56" y2="54" stroke="url(#nexus-gradient)" stroke-width="2" opacity="0.6"/>
+  <line x1="50" y1="85" x2="50" y2="58" stroke="url(#nexus-gradient)" stroke-width="2" opacity="0.6"/>
+  <line x1="25" y1="70" x2="44" y2="54" stroke="url(#nexus-gradient)" stroke-width="2" opacity="0.6"/>
+  <line x1="25" y1="40" x2="44" y2="46" stroke="url(#nexus-gradient)" stroke-width="2" opacity="0.6"/>
+  
+  <!-- Inner Nodes -->
+  <circle cx="50" cy="25" r="4" fill="#FFFFFF"/>
+  <circle cx="75" cy="40" r="4" fill="#FFFFFF"/>
+  <circle cx="75" cy="70" r="4" fill="#FFFFFF"/>
+  <circle cx="50" cy="85" r="4" fill="#FFFFFF"/>
+  <circle cx="25" cy="70" r="4" fill="#FFFFFF"/>
+  <circle cx="25" cy="40" r="4" fill="#FFFFFF"/>
+</svg>

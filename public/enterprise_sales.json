@@ -1,0 +1,86 @@
+[
+    {
+        "month": "Jan",
+        "revenue": 45000,
+        "active_users": 1200,
+        "conversion_rate": 3.2,
+        "region": "North"
+    },
+    {
+        "month": "Feb",
+        "revenue": 52000,
+        "active_users": 1450,
+        "conversion_rate": 3.5,
+        "region": "North"
+    },
+    {
+        "month": "Mar",
+        "revenue": 48000,
+        "active_users": 1300,
+        "conversion_rate": 3.1,
+        "region": "North"
+    },
+    {
+        "month": "Apr",
+        "revenue": 61000,
+        "active_users": 1900,
+        "conversion_rate": 4.2,
+        "region": "North"
+    },
+    {
+        "month": "May",
+        "revenue": 59000,
+        "active_users": 1850,
+        "conversion_rate": 3.9,
+        "region": "North"
+    },
+    {
+        "month": "Jun",
+        "revenue": 32000,
+        "active_users": 900,
+        "conversion_rate": 2.1,
+        "region": "North"
+    },
+    {
+        "month": "Jul",
+        "revenue": 75000,
+        "active_users": 2400,
+        "conversion_rate": 5.1,
+        "region": "North"
+    },
+    {
+        "month": "Aug",
+        "revenue": 82000,
+        "active_users": 2600,
+        "conversion_rate": 5.4,
+        "region": "North"
+    },
+    {
+        "month": "Sep",
+        "revenue": 78000,
+        "active_users": 2500,
+        "conversion_rate": 5.0,
+        "region": "North"
+    },
+    {
+        "month": "Oct",
+        "revenue": 91000,
+        "active_users": 3100,
+        "conversion_rate": 5.8,
+        "region": "North"
+    },
+    {
+        "month": "Nov",
+        "revenue": 105000,
+        "active_users": 3800,
+        "conversion_rate": 6.2,
+        "region": "North"
+    },
+    {
+        "month": "Dec",
+        "revenue": 120000,
+        "active_users": 4500,
+        "conversion_rate": 6.8,
+        "region": "North"
+    }
+]

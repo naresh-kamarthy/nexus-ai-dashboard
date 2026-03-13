@@ -1,0 +1,14 @@
+[
+  { "Month": "Jan", "Revenue": 45000, "Users": 1200 },
+  { "Month": "Feb", "Revenue": 52000, "Users": 1450 },
+  { "Month": "Mar", "Revenue": 48000, "Users": 1300 },
+  { "Month": "Apr", "Revenue": 61000, "Users": 1800 },
+  { "Month": "May", "Revenue": 55000, "Users": 1600 },
+  { "Month": "Jun", "Revenue": 67000, "Users": 2100 },
+  { "Month": "Jul", "Revenue": 72000, "Users": 2400 },
+  { "Month": "Aug", "Revenue": 69000, "Users": 2250 },
+  { "Month": "Sep", "Revenue": 78000, "Users": 2700 },
+  { "Month": "Oct", "Revenue": 85000, "Users": 3100 },
+  { "Month": "Nov", "Revenue": 82000, "Users": 2900 },
+  { "Month": "Dec", "Revenue": 95000, "Users": 3500 }
+]
